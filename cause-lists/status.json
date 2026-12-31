@@ -1,0 +1,41 @@
+{
+  "ranAt": "2026-12-31T23:21:13.007Z",
+  "dates": [
+    "2027-01-01",
+    "2027-01-02"
+  ],
+  "seats": [
+    "jabalpur",
+    "indore",
+    "gwalior"
+  ],
+  "blocked": false,
+  "stopReason": null,
+  "published": [],
+  "errors": [
+    {
+      "url": "https://mphc.gov.in/causelist?bench=JBP&date=01-01-2027&list_type=motion",
+      "error": "fetch failed"
+    },
+    {
+      "url": "https://mphc.gov.in/causelist?bench=IND&date=01-01-2027&list_type=motion",
+      "error": "fetch failed"
+    },
+    {
+      "url": "https://mphc.gov.in/causelist?bench=GWL&date=01-01-2027&list_type=motion",
+      "error": "fetch failed"
+    },
+    {
+      "url": "https://mphc.gov.in/causelist?bench=JBP&date=02-01-2027&list_type=motion",
+      "error": "fetch failed"
+    },
+    {
+      "url": "https://mphc.gov.in/causelist?bench=IND&date=02-01-2027&list_type=motion",
+      "error": "fetch failed"
+    },
+    {
+      "url": "https://mphc.gov.in/causelist?bench=GWL&date=02-01-2027&list_type=motion",
+      "error": "fetch failed"
+    }
+  ]
+}
