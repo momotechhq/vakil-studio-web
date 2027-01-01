@@ -1,8 +1,8 @@
 {
-  "ranAt": "2027-01-01T09:33:54.675Z",
+  "ranAt": "2027-01-01T21:17:29.109Z",
   "dates": [
-    "2027-01-01",
-    "2027-01-02"
+    "2027-01-02",
+    "2027-01-03"
   ],
   "seats": [
     "jabalpur",
@@ -14,28 +14,28 @@
   "published": [],
   "errors": [
     {
-      "url": "https://mphc.gov.in/causelist?bench=JBP&date=01-01-2027&list_type=motion",
-      "error": "fetch failed (UNABLE_TO_VERIFY_LEAF_SIGNATURE)"
-    },
-    {
-      "url": "https://mphc.gov.in/causelist?bench=IND&date=01-01-2027&list_type=motion",
-      "error": "fetch failed (UNABLE_TO_VERIFY_LEAF_SIGNATURE)"
-    },
-    {
-      "url": "https://mphc.gov.in/causelist?bench=GWL&date=01-01-2027&list_type=motion",
-      "error": "fetch failed (UNABLE_TO_VERIFY_LEAF_SIGNATURE)"
-    },
-    {
       "url": "https://mphc.gov.in/causelist?bench=JBP&date=02-01-2027&list_type=motion",
-      "error": "fetch failed (UNABLE_TO_VERIFY_LEAF_SIGNATURE)"
+      "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
     },
     {
       "url": "https://mphc.gov.in/causelist?bench=IND&date=02-01-2027&list_type=motion",
-      "error": "fetch failed (UNABLE_TO_VERIFY_LEAF_SIGNATURE)"
+      "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
     },
     {
       "url": "https://mphc.gov.in/causelist?bench=GWL&date=02-01-2027&list_type=motion",
-      "error": "fetch failed (UNABLE_TO_VERIFY_LEAF_SIGNATURE)"
+      "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+    },
+    {
+      "url": "https://mphc.gov.in/causelist?bench=JBP&date=03-01-2027&list_type=motion",
+      "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+    },
+    {
+      "url": "https://mphc.gov.in/causelist?bench=IND&date=03-01-2027&list_type=motion",
+      "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+    },
+    {
+      "url": "https://mphc.gov.in/causelist?bench=GWL&date=03-01-2027&list_type=motion",
+      "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
     }
   ]
 }
